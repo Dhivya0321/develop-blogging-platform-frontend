@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogging Platform</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:20px auto;
+}
+
+.blog-card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.blog-card h2{
+    margin-bottom:10px;
+}
+
+.blog-card p{
+    color:#555;
+    margin-bottom:10px;
+}
+
+.btn{
+    background:#007bff;
+    color:white;
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.create-post{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Blogging Platform</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Blogs</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="create-post">
+        <h2>Create New Post</h2>
+
+        <input type="text" placeholder="Enter Blog Title">
+
+        <textarea rows="5" placeholder="Write your blog content..."></textarea>
+
+        <button class="btn">Publish</button>
+    </div>
+
+    <div class="blog-card">
+        <h2>How to Learn HTML</h2>
+        <p>Published on June 12, 2026</p>
+        <p>
+            HTML is the foundation of web development.
+            It is used to structure web pages.
+        </p>
+        <button class="btn">Read More</button>
+    </div>
+
+    <div class="blog-card">
+        <h2>Introduction to CSS</h2>
+        <p>Published on June 10, 2026</p>
+        <p>
+            CSS is used to style websites and make them
+            visually attractive.
+        </p>
+        <button class="btn">Read More</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Blogging Platform. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
